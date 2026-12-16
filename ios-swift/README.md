@@ -2,7 +2,7 @@
 
 ### Overview
 
-This is a starter app that is intended to be used with the Getting Started with iOS [YouTube tutorial](https://www.youtube.com/watch?v=9fgmW38usTo). It implements a very basic app that allows a user to connect to their bank via Plaid, and then makes a simple call to /auth/get to retrieve the user's routing number. This application uses Swift on the front end, and NodeJS/Express on the backend.
+This is a starter app that is intended to be used with the Getting Started with iOS [YouTube tutorial](https://www.youtube.com/watch?v=9fgmW38usTo). It implements a very basic app that allows a user to connect to their bank via Plaid, and then makes a simple call to `/auth/get` to retrieve the user's routing number. This application uses Swift on the front end, and NodeJS/Express on the backend.
 
 ### Running the app
 
@@ -42,7 +42,7 @@ Copy the included **.env.template** to a file called **.env**.
 cp .env.template .env
 ```
 
-Fill out the contents of the **.env** file with the [client ID and secret in your Plaid dashboard](https://dashboard.plaid.com/team/keys). Make sure to pick the appropriate secret value for the environment you're using. (We recommend using sandbox to start.)
+Fill out the contents of the **.env** file with the [client ID and secret in your Plaid dashboard](https://dashboard.plaid.com/developers/keys). Make sure to pick the appropriate secret value for the environment you're using. (We recommend using sandbox to start.)
 
 Also, add a user ID to represent the current "logged in" user.
 

@@ -36,7 +36,7 @@ Copy the included **.env.template** to a file called **.env**.
 cp .env.template .env
 ```
 
-Fill out the contents of the **.env** file with the [client ID and secret in your Plaid dashboard](https://dashboard.plaid.com/team/keys). Make sure to pick the appropriate secret value for the environment you're using. (We recommend using sandbox to start.)
+Fill out the contents of the **.env** file with the [client ID and secret in your Plaid dashboard](https://dashboard.plaid.com/developers/keys). Make sure to pick the appropriate secret value for the environment you're using. (We recommend using sandbox to start.)
 
 #### (Optional) Configure a webhook
 
@@ -64,7 +64,7 @@ The server will start running on port 8000 and will update whenever you make a c
 
 #### Sandbox test credentials
 
-Use `user_transactions_dynamic` as the username, and any non-blank string as the password. You can call `/transactions/refresh` to simulate a transactions update in Sandbox. This generates new pending transactions, moves previously pending transactions to posted, and adds any newly scheduled recurring transactions. All appropriate transaction webhooks will also be fired at this time.
+Select a non-OAuth test institution such as First Platypus Bank, then use `user_transactions_dynamic` as the username and any non-blank string as the password. You can call `/transactions/refresh` to simulate a transactions update in Sandbox. This generates new pending transactions, moves previously pending transactions to posted, and adds any newly scheduled recurring transactions. All appropriate transaction webhooks will also be fired at this time.
 
 You can also use the standard `user_good` / `pass_good` credentials, but the transactions data will be less realistic, and `/transactions/refresh` won't generate new activity. 
 
