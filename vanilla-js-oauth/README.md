@@ -38,7 +38,9 @@ Copy the included **.env.example** to a file called **.env**.
 cp .env.example .env
 ```
 
-Fill out the contents of the **.env** file with the [client ID and Sandbox secret in your Plaid dashboard](https://dashboard.plaid.com/team/keys). Don't place quotes around the credentials. Use the "Sandbox" secret when setting the `PLAID_SECRET` variable.
+Fill out the contents of the **.env** file with the [client ID and Sandbox secret in your Plaid dashboard](https://dashboard.plaid.com/developers/keys). Don't place quotes around the credentials. Use the "Sandbox" secret when setting the `PLAID_SECRET` variable.
+
+Before running the `finished` app, add `http://localhost:8000/oauth-return.html` to **Allowed redirect URIs** on the [API page](https://dashboard.plaid.com/developers/api) of the Plaid Dashboard.
 
 #### Start the server
 
