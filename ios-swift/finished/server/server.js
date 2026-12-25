@@ -81,7 +81,7 @@ app.post("/server/generate_link_token", async (req, res, next) => {
       "Running into an error! Note that if you have an error when creating a " +
         "link token, it's frequently because you have the wrong client_id " +
         "or secret for the environment, or you forgot to copy over your " +
-        ".env.template file to.env."
+        ".env.template file to .env."
     );
     next(error);
   }

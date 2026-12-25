@@ -58,7 +58,7 @@ const displayAuthDetails = function (authStatus, microsReady) {
     case "verification_expired":
     case "verification_failed":
       moreDetails.textContent =
-        "You account failed to verify. You'll need to connect again";
+        "Your account failed to verify. You'll need to connect again";
       break;
     case "pending_manual_verification":
       moreDetails.textContent = microsReady
