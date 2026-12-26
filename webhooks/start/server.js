@@ -231,7 +231,7 @@ app.post("/server/update_webhook", async (req, res, next) => {
 });
 
 /**
- * We've received a webhook! We should probably so something with it.
+ * We've received a webhook! We should probably do something with it.
  */
 app.post("/server/receive_webhook", async (req, res, next) => {
   try {

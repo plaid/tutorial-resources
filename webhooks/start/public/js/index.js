@@ -63,7 +63,7 @@ function displaySimplifiedData(simplifiedData) {
 }
 
 const fireTestWebhook = async function () {
-  // TODO: FIll this out
+  // TODO: Fill this out
 };
 
 const updateWebhook = async function () {
